@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome for weather icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body>
+
+    <div class="app">
+
+      <!-- Header -->
+      <h1 class="app-title">Weather App</h1>
+
+      <!-- Search Box -->
+      <div class="search-box">
+        <input
+          type="text"
+          id="city-input"
+          placeholder="Enter city name..."
+          autocomplete="off"
+        />
+        <button id="search-btn">
+          <i class="fa fa-search"></i>
+        </button>
+      </div>
+
+      <!-- Error message (hidden by default) -->
+      <p class="error-msg" id="error-msg">City not found. Please try again.</p>
+
+      <!-- Weather Card (hidden until data loads) -->
+      <div class="weather-card" id="weather-card">
+
+        <!-- City & Date -->
+        <div class="city-info">
+          <h2 id="city-name">--</h2>
+          <p id="date">--</p>
+        </div>
+
+        <!-- Weather Icon -->
+        <div class="weather-icon">
+          <img id="weather-icon" src="" alt="weather icon" />
+        </div>
+
+        <!-- Temperature -->
+        <div class="temperature">
+          <span id="temp">--</span>
+          <span class="unit">°C</span>
+        </div>
+
+        <!-- Description -->
+        <p class="description" id="description">--</p>
+
+        <!-- Stats Row -->
+        <div class="stats">
+
+          <div class="stat">
+            <i class="fa fa-droplet"></i>
+            <div>
+              <p class="stat-value" id="humidity">--%</p>
+              <p class="stat-label">Humidity</p>
+            </div>
+          </div>
+
+          <div class="stat">
+            <i class="fa fa-wind"></i>
+            <div>
+              <p class="stat-value" id="wind">-- km/h</p>
+              <p class="stat-label">Wind speed</p>
+            </div>
+          </div>
+
+          <div class="stat">
+            <i class="fa fa-eye"></i>
+            <div>
+              <p class="stat-value" id="visibility">-- km</p>
+              <p class="stat-label">Visibility</p>
+            </div>
+          </div>
+
+          <div class="stat">
+            <i class="fa fa-gauge"></i>
+            <div>
+              <p class="stat-value" id="pressure">-- hPa</p>
+              <p class="stat-label">Pressure</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Loading spinner (hidden by default) -->
+      <div class="loader" id="loader">
+        <i class="fa fa-circle-notch fa-spin"></i>
+      </div>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
